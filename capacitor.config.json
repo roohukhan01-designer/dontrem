@@ -1,0 +1,19 @@
+{
+  "appId": "com.roohu.searchagent",
+  "appName": "Search Agent",
+  "webDir": "www",
+  "backgroundColor": "#2A1FC4",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": {
+      "launchShowDuration": 2500,
+      "launchAutoHide": true,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#3A2FE0",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": false
+    }
+  }
+}
